@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>S. Vanuthi — Portfolio</title>
+
+  <!-- Google Font -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS file -->
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <strong>S. Vanuthi</strong>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#education">Education</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+    <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView()">Hire Me</button>
+
+  </header>
+
+  <!-- Hero -->
+
+  <section class="hero" id="home">
+
+    <p>🌟 Aspiring Software Developer</p>
+
+    <h1>Hello, I'm <span class="accent">S. Vanuthi</span></h1>
+
+    <p class="muted">Currently pursuing Bachelor of Computer Applications at <br>R.B. Gothi Jain College for Women.<br>
+
+    Completed schooling at Government Higher Secondary School.</p>
+
+    <div>
+
+      <span class="pill">🎓 BCA Student</span>
+
+      <span class="pill">💻 Web Developer</span>
+
+      <span class="pill">🚀 IT Aspirant</span>
+
+    </div>
+
+  </section>
+
+  <!-- About -->
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="card">
+
+      <p>I am a BCA student passionate about coding and web development. My ambition is to become a <strong>Software Developer</strong> in the IT industry. I am continuously learning and eager to gain hands-on experience through projects and collaboration.</p>
+
+    </div>
+
+  </section>
+
+  <!-- Education -->
+
+  <section id="education">
+
+    <h2>Education</h2>
+
+    <div class="card">
+
+      <p><strong>Bachelor of Computer Applications</strong> — R.B. Gothi Jain College for Women (Present)</p>
+
+      <p class="muted">Focus: Programming, Web Development, Database Systems</p>
+
+    </div>
+
+    <div class="card">
+
+      <p><strong>Schooling</strong> — Government Higher Secondary School (Completed)</p>
+
+      <p class="muted">Strong foundation in Computer Science and Mathematics</p>
+
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+
+  <section id="skills">
+
+    <h2>Skills</h2>
+
+    <div class="card">
+
+      <p><strong>Languages:</strong> HTML, CSS, JavaScript, C</p>
+
+      <p><strong>Tools:</strong> Git, VS Code, Chrome DevTools</p>
+
+      <p><strong>Soft Skills:</strong> Problem Solving, Teamwork, Quick Learner</p>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="card">
+
+      <h3>Personal Portfolio Website</h3>
+
+      <p class="muted">Designed using HTML, CSS, and JavaScript.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>To-Do App</h3>
+
+      <p class="muted">A simple app to manage daily tasks using JS local storage.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Calculator</h3>
+
+      <p class="muted">Built with HTML, CSS, and JavaScript for quick calculations.</p>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact">
+
+    <h2>Contact</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Your name" required>
+
+      <input type="email" id="email" placeholder="Your email" required>
+
+      <textarea id="message" rows="4" placeholder="Your message..." required></textarea>
+
+      <button class="btn btn-primary" type="submit">Send</button>
+
+    </form>
+
+    <p id="formMsg" class="muted"></p>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <small>© <span id="year"></span> S. Vanuthi — Portfolio Project</small>
+
+  </footer>
+
+  <!-- JavaScript file -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
